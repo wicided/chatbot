@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# 密钥和配置
+.env
+config.json
+config.toml
+*.lock
+
+# 运行时数据
+history_mp/
+long_term_memory/
+logs/
+chat_export/
+*.log
+
+# cc-connect
+.cc-connect/
+
+# 旧版项目
+wechat-bot/
+wechat/
+main.py
+start.ps1
+
+# 大文件
+cloudflared.exe
+*.zip
+*.png
+
+# 原始聊天数据
+李佳怡聊天记录/
+**/raw/*.json
+**/examples/*.json
+
+# 临时脚本
+deploy*.py
+deploy*.sh
+fix*.py
+check*.py
+install*.py
+setup*.py
+server*.py
+decrypt*.py
+analyze*.py
+extract*.py
+find*.py
+test*.py
+process*.py
+_deploy*.py
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
